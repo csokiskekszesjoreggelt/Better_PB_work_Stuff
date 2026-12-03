@@ -8,14 +8,12 @@ namespace Better_PB_work_Stuff
 {
     public class Tile
     {
-        public int X;
-        public int Y;
-        public bool CanWalk;
-
-        public Tile(int x, int y)
+        public string Id { get; set; }
+        public string Type { get; set; }
+        public bool IsDoorOpen { get; set; }
+        public Tile()
         {
-            X = x;
-            Y = y;
+
         }
     }
 }
