@@ -1,4 +1,5 @@
 ﻿using System.Media;
+using ForgottenApp;
 
 namespace Better_PB_work_Stuff
 {
@@ -11,6 +12,7 @@ namespace Better_PB_work_Stuff
             Room room3 = new Room(RoomGenerator.Room3Generate());
             Player player = new Player("j;7");
             SoundPlayer Music = new SoundPlayer("core.wav");
+            Random rnd = new Random();
             bool controlling = true;
             bool music = true;
             int plantedFarmlandCount = 330;
@@ -137,6 +139,11 @@ namespace Better_PB_work_Stuff
                                             {
                                                 roomNum++;
                                                 player.Tile = "j;2";
+                                                if (rnd.Next(0, 101) == 66)
+                                                {
+                                                    Music.Stop();
+                                                    ForgottenMan.EndOfProgram();
+                                                }
                                             }
                                             else
                                             {
@@ -203,6 +210,11 @@ namespace Better_PB_work_Stuff
                                             {
                                                 roomNum--;
                                                 player.Tile = "j;48;";
+                                                if (rnd.Next(0, 101) == 66)
+                                                {
+                                                    Music.Stop();
+                                                    ForgottenMan.EndOfProgram();
+                                                }
                                             }
                                             else
                                             {
@@ -243,9 +255,14 @@ namespace Better_PB_work_Stuff
                             controlling = false;
                         }
                         break;
+                    default:
+                        Visual.Empty();
+                        ForgottenMan.EndOfProgram();
+                        break;
                 }
             }
-            Console.WriteLine("You did it");
+            Visual.YouWon();
+            Console.ReadKey(true);
         }
     }
 }

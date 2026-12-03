@@ -9,9 +9,42 @@ namespace Better_PB_work_Stuff
     public class Visual
     {
         // " █ ▓ ▒ ░ "
+        public static void Empty()
+        {
+            Console.SetCursorPosition(0, 0);
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
+        }
         public static void Allignment()
         {
-            Console.WriteLine("*--------------------------------------------------------=<O>=---------------------------------------------------------*");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                                                                                      |");
@@ -39,7 +72,7 @@ namespace Better_PB_work_Stuff
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|   Press any button to continue...                                                                                    |");
             Console.WriteLine("|                                                                                                                      |");
-            Console.WriteLine("*--------------------------------------------------------=<O>=---------------------------------------------------------*");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
         }
         public static void Room(Room r, string PlayerPos, int remain)
         {
@@ -51,7 +84,7 @@ namespace Better_PB_work_Stuff
             string plantedland = "▓▓";
             string door = "[]";
             int count = 1;
-            Console.WriteLine(",---------------------------------------------------------<()>---------------------------------------------------------,");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
             Console.WriteLine("|                                                                                                                      |");
             foreach (Tile t in r.Tiles)
             {
@@ -148,18 +181,50 @@ namespace Better_PB_work_Stuff
             Console.WriteLine("|  the next room.                                |         Close Program --> Esc |             Empty Farmland --> '░░' |");
             if (remain.ToString().Length == 1)
             {
-                Console.WriteLine($"|  Remaining: {remain}                                  |              Stop Music --> G |           Planted Farmland --> '//' |");
+                Console.WriteLine($"|  Remaining: {remain}                                  |      Start / Stop Music --> G |           Planted Farmland --> '▓▓' |");
             }
             else if (remain.ToString().Length == 2)
             {
-                Console.WriteLine($"|  Remaining: {remain}                                 |              Stop Music --> G |           Planted Farmland --> '//' |");
+                Console.WriteLine($"|  Remaining: {remain}                                 |      Start / Stop Music --> G |           Planted Farmland --> '▓▓' |");
             }
             else
             {
-                Console.WriteLine($"|  Remaining: {remain}                                |              Stop Music --> G |           Planted Farmland --> '//' |");
+                Console.WriteLine($"|  Remaining: {remain}                                |      Start / Stop Music --> G |           Planted Farmland --> '▓▓' |");
             }
-            Console.WriteLine("|                                                |                               |                       Door --> '▓▓' |");
-            Console.WriteLine("'---------------------------------------------------------<()>---------------------------------------------------------'");
+            Console.WriteLine("|                                                |                               |                       Door --> '[]' |");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
+        }
+        public static void YouWon()
+        {
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine(@"|                                 _____ _                 _                        _                                   |");
+            Console.WriteLine(@"|                                |_   _| |__   __ _ _ __ | | __  _   _  ___  _   _| |                                  |");
+            Console.WriteLine(@"|                                  | | | '_ \ / _` | '_ \| |/ / | | | |/ _ \| | | | |                                  |");
+            Console.WriteLine(@"|                                  | | | | | | (_| | | | |   <  | |_| | (_) | |_| |_|                                  |");
+            Console.WriteLine(@"|                                  |_| |_| |_|\__,_|_| |_|_|\_\  \__, |\___/ \__,_(_)                                  |");
+            Console.WriteLine(@"|                                                                |___/                                                 |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                          ...for participating in this test.                                          |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|   Press any button to conclude the test...                                                                           |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
         }
     }
 }

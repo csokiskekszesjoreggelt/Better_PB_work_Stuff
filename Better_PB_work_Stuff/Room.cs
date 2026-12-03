@@ -225,10 +225,7 @@ namespace Better_PB_work_Stuff
                     if (l == 'j' && i == 1)
                     {
                         t.Add(new Tile($"{l};{i}", "Door"));
-                        if (i == 4)
-                        {
-                            t.Last().DoorOpen();
-                        }
+                        t.Last().DoorOpen();
                     }
                     else if (i == 1 || i == 52 || (i > 5 && i < 47))
                     {
