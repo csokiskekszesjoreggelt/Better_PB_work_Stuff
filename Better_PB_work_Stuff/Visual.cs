@@ -9,5 +9,37 @@ namespace Better_PB_work_Stuff
     public class Visual
     {
         // " █ ▓ ▒ ░ "
+        public static void FullEmpty()
+        {
+            Console.WriteLine(".---------------------------------------------------------<()>---------------------------------------------------------.");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine(":----------------------------------------------------------------------------------------------------------------------:");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("˙---------------------------------------------------------<()>---------------------------------------------------------˙");
+        }
     }
 }

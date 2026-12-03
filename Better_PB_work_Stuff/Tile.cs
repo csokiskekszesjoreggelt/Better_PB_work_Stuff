@@ -11,9 +11,15 @@ namespace Better_PB_work_Stuff
         public string Id { get; set; }
         public string Type { get; set; }
         public bool IsDoorOpen { get; set; }
-        public Tile()
+        public Tile(string id, string type)
         {
-
+            Id = id;
+            Type = type;
+            IsDoorOpen = false;
+        }
+        public void DoorOpen()
+        {
+            IsDoorOpen = true;
         }
     }
 }
