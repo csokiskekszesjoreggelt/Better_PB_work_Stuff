@@ -21,5 +21,14 @@ namespace Better_PB_work_Stuff
         {
             IsDoorOpen = true;
         }
+        public int Plant()
+        {
+            if (Type == "Farmland")
+            {
+                Type = "Plantedland";
+                return 1;
+            }
+            return 0;
+        }
     }
 }

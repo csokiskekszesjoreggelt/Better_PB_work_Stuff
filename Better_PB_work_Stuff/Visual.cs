@@ -11,9 +11,37 @@ namespace Better_PB_work_Stuff
         // " █ ▓ ▒ ░ "
         public static void Allignment()
         {
-
+            Console.WriteLine("*--------------------------------------------------------=<O>=---------------------------------------------------------*");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine(":----------------------------------------------------------------------------------------------------------------------:");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|   Align the borders of the window to fit this box properly before going onwards.                                     |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("|   Press any button to continue...                                                                                    |");
+            Console.WriteLine("|                                                                                                                      |");
+            Console.WriteLine("*--------------------------------------------------------=<O>=---------------------------------------------------------*");
         }
-        public static void Room(Room r, string PlayerPos)
+        public static void Room(Room r, string PlayerPos, int remain)
         {
             Console.SetCursorPosition(0, 0);
             string wall = "  ";
@@ -23,7 +51,7 @@ namespace Better_PB_work_Stuff
             string plantedland = "▓▓";
             string door = "[]";
             int count = 1;
-            Console.WriteLine(".---------------------------------------------------------<()>---------------------------------------------------------.");
+            Console.WriteLine(",---------------------------------------------------------<()>---------------------------------------------------------,");
             Console.WriteLine("|                                                                                                                      |");
             foreach (Tile t in r.Tiles)
             {
@@ -45,7 +73,7 @@ namespace Better_PB_work_Stuff
                     {
                         Console.Write($"|       {plantedland}");
                     }
-                    else if (t.Type == "Door")
+                    else if (t.Type == "Door" && t.IsDoorOpen)
                     {
                         Console.Write($"|       {door}");
                     }
@@ -73,7 +101,7 @@ namespace Better_PB_work_Stuff
                     {
                         Console.Write($"{plantedland}       |\n");
                     }
-                    else if (t.Type == "Door")
+                    else if (t.Type == "Door" && t.IsDoorOpen)
                     {
                         Console.Write($"{door}       |\n");
                     }
@@ -101,7 +129,7 @@ namespace Better_PB_work_Stuff
                     {
                         Console.Write($"{plantedland}");
                     }
-                    else if (t.Type == "Door")
+                    else if (t.Type == "Door" && t.IsDoorOpen)
                     {
                         Console.Write($"{door}");
                     }
@@ -118,7 +146,18 @@ namespace Better_PB_work_Stuff
             Console.WriteLine("| --------                                       | ---------   Movement --> WASD | --------------      Ground --> '▒▒' |");
             Console.WriteLine("| *Replant all the farmlands to open the door to |           Movement --> Arrows |                     Player --> '██' |");
             Console.WriteLine("|  the next room.                                |         Close Program --> Esc |             Empty Farmland --> '░░' |");
-            Console.WriteLine("|                                                |              Stop Music --> G |           Planted Farmland --> '//' |");
+            if (remain.ToString().Length == 1)
+            {
+                Console.WriteLine($"|  Remaining: {remain}                                  |              Stop Music --> G |           Planted Farmland --> '//' |");
+            }
+            else if (remain.ToString().Length == 2)
+            {
+                Console.WriteLine($"|  Remaining: {remain}                                 |              Stop Music --> G |           Planted Farmland --> '//' |");
+            }
+            else
+            {
+                Console.WriteLine($"|  Remaining: {remain}                                |              Stop Music --> G |           Planted Farmland --> '//' |");
+            }
             Console.WriteLine("|                                                |                               |                       Door --> '▓▓' |");
             Console.WriteLine("'---------------------------------------------------------<()>---------------------------------------------------------'");
         }
