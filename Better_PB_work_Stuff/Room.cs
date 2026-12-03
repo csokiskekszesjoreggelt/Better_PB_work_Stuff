@@ -16,7 +16,7 @@ namespace Better_PB_work_Stuff
     }
     public class RoomGenerator()
     {
-        public List<Tile> Room1Generate()
+        public static List<Tile> Room1Generate()
         {
             // " █ ▓ ▒ ░ "
             ///  __--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--
@@ -40,7 +40,41 @@ namespace Better_PB_work_Stuff
             /// '                                                                                                        '
             ///  __--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--
             List<Tile> t = new List<Tile>();
-
+            char letter = 'a';
+            while (letter != 's')
+            {
+                foreach (Tile tile in RowGenerate(letter))
+                {
+                    t.Add(tile);
+                }
+                letter++;
+            }
+            return t;
+        }
+        public static List<Tile> RowGenerate(char l)
+        {
+            List<Tile> t = new List<Tile>();
+            if (l == 'a' || l == 'b' || l == 'q' || l == 'r')
+            {
+                for (int i = 1; i < 53; i++)
+                {
+                    t.Add(new Tile($"{l};{i}", "Wall"));
+                }
+            }
+            else
+            {
+                for (int i = 1; i < 53; i++)
+                {
+                    if (i < 5 || i > 48)
+                    {
+                        t.Add(new Tile($"{l};{i}", "Wall"));
+                    }
+                    else
+                    {
+                        t.Add(new Tile($"{l};{i}", "Ground"));
+                    }
+                }
+            }
             return t;
         }
     }
