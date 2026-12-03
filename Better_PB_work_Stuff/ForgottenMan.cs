@@ -20,6 +20,7 @@ namespace ForgottenApp
     {
         private static void ForgottenI()
         {
+            Console.SetCursorPosition(0, 0);
             Console.WriteLine(",----------------------------------------------------------------------------------------------------------------------,");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                              ███████████                                             |");
@@ -53,7 +54,7 @@ namespace ForgottenApp
         }
         private static void ForgottenII()
         {
-            Console.CursorTop -= 29;
+            Console.SetCursorPosition(0, 0);
             Console.WriteLine(",----------------------------------------------------------------------------------------------------------------------,");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                              ███████████                                             |");
@@ -87,7 +88,7 @@ namespace ForgottenApp
         }
         private static void ForgottenIIIA()
         {
-            Console.CursorTop -= 29;
+            Console.SetCursorPosition(0, 0);
             Console.WriteLine(",----------------------------------------------------------------------------------------------------------------------,");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                              ███████████                                             |");
@@ -121,7 +122,7 @@ namespace ForgottenApp
         }
         private static void ForgottenIIIB()
         {
-            Console.CursorTop -= 29;
+            Console.SetCursorPosition(0, 0);
             Console.WriteLine(",----------------------------------------------------------------------------------------------------------------------,");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                              ███████████                                             |");

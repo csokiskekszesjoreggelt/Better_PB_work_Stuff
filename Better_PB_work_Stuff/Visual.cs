@@ -196,6 +196,7 @@ namespace Better_PB_work_Stuff
         }
         public static void YouWon()
         {
+            Console.SetCursorPosition(0, 0);
             Console.WriteLine("*--------------------------------------------------------=<()>=--------------------------------------------------------*");
             Console.WriteLine("|                                                                                                                      |");
             Console.WriteLine("|                                                                                                                      |");
