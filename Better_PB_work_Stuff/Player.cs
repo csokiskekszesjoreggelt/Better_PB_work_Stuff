@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -42,7 +43,15 @@ namespace Better_PB_work_Stuff
                 }
                 else if (keyPress == ConsoleKey.Escape)
                 {
+                    control = false;
                     Environment.Exit(0);
+                }
+
+                if (CurrentRoom.AllTiles[PosY][PosX].IsDoor)
+                {
+                    CurrentRoom = CurrentRoom.AllTiles[PosY][PosX].GoToRoom;
+                    PosX = CurrentRoom.AllTiles[PosY][PosX].GoX;
+                    PosY = CurrentRoom.AllTiles[PosY][PosX].GoY;
                 }
             }
         }

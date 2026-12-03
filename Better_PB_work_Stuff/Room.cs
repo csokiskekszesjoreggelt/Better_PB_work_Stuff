@@ -22,12 +22,12 @@ namespace Better_PB_work_Stuff
                 {
                     if (currentRow == 1 || currentColumn == 1)
                     {
-                        AllTiles.Last().Add(new Wall(currentColumn, currentRow));
+                        AllTiles.Last().Add(new Tile(currentColumn, currentRow, false));
                         currentColumn++;
                     }
                     else
                     {
-                        AllTiles.Last().Add(new Tile(currentColumn, currentRow));
+                        AllTiles.Last().Add(new Tile(currentColumn, currentRow, true));
                         currentColumn++;
                     }
                    
@@ -41,11 +41,17 @@ namespace Better_PB_work_Stuff
 
         public void MakeWallTile(int x, int y)
         {
-            AllTiles[y][x] = new Wall(x, y);
+            AllTiles[y][x] = new Tile(x, y, false);
         }
         public void MakeGroundTile(int x, int y)
         {
-            AllTiles[y][x] = new Ground(x, y);
+            AllTiles[y][x] = new Tile(x, y, true );
         }
+
+        public void makeDoorTile(int x, int y, Room goWhere, int goWhereX, int goWhereY)
+        {
+            AllTiles[y][x] = new Tile(x, y, true, goWhere, goWhereX, goWhereY);
+        }
+
     }
 }
