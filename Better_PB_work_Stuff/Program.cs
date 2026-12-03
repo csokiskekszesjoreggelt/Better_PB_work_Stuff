@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-
+            Player player = new Player(1, 1, new Room(5, 5));
+            player.Play();
         }
     }
 }

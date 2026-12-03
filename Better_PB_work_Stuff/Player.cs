@@ -18,10 +18,9 @@ namespace Better_PB_work_Stuff
             PosY = y;
             CurrentRoom = room;
         }
-        public void movement()
+        public void Play()
         {
-            bool control = true;
-            while (control)
+            while (true)
             {
                 ConsoleKey keyPress = Console.ReadKey(true).Key;
                 if(keyPress == ConsoleKey.UpArrow && CurrentRoom.AllTiles[PosY - 1][PosX].CanWalk==true)
